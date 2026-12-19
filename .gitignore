@@ -1,0 +1,24 @@
+node_modules/
+dist/
+data/
+server/handler.js
+*.log
+.DS_Store
+coverage/
+
+# Variables de entorno: nunca se suben
+.env
+.env.*
+!.env.example
+
+# Datos reales de clientes: nunca se suben
+datos/reales/
+datos/importacion*/
+importacion_real/
+**/clientes_reales*.csv
+**/*_reales*.csv
+capturas/
+.vercel
+*.csv
+.env*
+secretos/
